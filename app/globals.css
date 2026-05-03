@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  --color-bg: var(--surface-bg);
+  --color-fg: var(--text-primary);
+  --color-muted: var(--text-muted);
+  --color-border: var(--stroke);
+  --color-accent: var(--accent);
+
+  --shadow-glow: 0 0 80px color-mix(in oklab, var(--accent) 35%, transparent);
+}
+
+:root {
+  --surface-bg: #06080c;
+  --surface-elevated: #0e1118;
+  --surface-card: rgba(255, 255, 255, 0.03);
+  --stroke: rgba(255, 255, 255, 0.08);
+  --text-primary: #f4f6fa;
+  --text-muted: #9aa3b2;
+  --accent: #5eead4;
+  --accent-strong: #2dd4bf;
+  --accent-glow: color-mix(in oklab, #5eead4 55%, transparent);
+  --accent-dim: color-mix(in oklab, #5eead4 18%, transparent);
+  --gradient-hero: radial-gradient(
+      120% 80% at 80% -10%,
+      color-mix(in oklab, #5eead4 22%, transparent) 0%,
+      transparent 55%
+    ),
+    radial-gradient(
+      70% 50% at 10% 20%,
+      color-mix(in oklab, #818cf8 18%, transparent) 0%,
+      transparent 50%
+    );
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  @apply bg-[var(--surface-bg)] font-sans text-[var(--text-primary)] antialiased;
+  background-image: var(--gradient-hero);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--accent) 35%, transparent);
+  color: var(--surface-bg);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.glass {
+  background: rgba(6, 8, 12, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.card-ring {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 0 0 1px var(--stroke);
+}
+
+.ring-glow:hover {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 0 0 1px color-mix(in oklab, var(--accent) 35%, var(--stroke)),
+    0 16px 48px -16px color-mix(in oklab, var(--accent) 25%, transparent);
+}
+
+.timeline-line {
+  background: linear-gradient(
+    180deg,
+    var(--accent) 0%,
+    color-mix(in oklab, var(--accent) 15%, transparent) 100%
+  );
+}
