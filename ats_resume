@@ -1,0 +1,228 @@
+%-------------------------
+% Resume in Latex — ATS-optimized v2 (linear layout, no columns, no icons)
+% Author : Nitin Jha
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\input{glyphtounicode}
+
+\pagestyle{empty}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure PDF is machine readable / ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands — fully linear, no \hfill, no column-like positioning
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+% #1 Title  #2 Dates  #3 Company  #4 Location
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item[]
+  \textbf{#1} --- #3, #4 ~ $|$ ~ \textit{\small #2}
+  \vspace{-4pt}
+}
+
+% #1 Project description line  #2 Date
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-2pt}\item[]
+  \small #1 ~ $|$ ~ \textit{\small #2}
+  \vspace{-4pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\Huge \scshape Nitin Jha} \\ \vspace{2pt}
+  {\large Full-Stack Software Engineer} \\ \vspace{2pt}
+  \small
+  Pune, Maharashtra, India ~ $|$ ~ +91 9158269108 ~ $|$ ~
+  \href{mailto:nitinjha1053@gmail.com}{nitinjha1053@gmail.com} ~ $|$ ~
+  \href{https://www.linkedin.com/in/nitin-jha-076b73229/}{linkedin.com/in/nitin-jha-076b73229} ~ $|$ ~
+  \href{https://github.com/nitin1053}{github.com/nitin1053} ~ $|$ ~
+  \href{https://portfolio-js-one-zeta.vercel.app/}{portfolio-js-one-zeta.vercel.app}
+  \vspace{-8pt}
+\end{center}
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Full-stack software engineer with 2+ years of experience designing, developing, and deploying scalable enterprise web applications. Expertise in Java, Spring Boot, Spring Framework, Spring Security, Hibernate, JPA, XML, SOAP, REST APIs, Python, Django, React.js, Next.js, TypeScript, PostgreSQL, microservices, JWT, OAuth 2.0, CI/CD, Docker, and AI/ML integration. Delivered measurable impact including a 40\% reduction in system downtime, 35\% faster API response times, and 95\% client satisfaction across 5+ engagements. Strong foundation in object-oriented programming (OOP), design patterns, software development life cycle (SDLC), unit testing with JUnit and Mockito, Maven and Gradle builds, and Agile/Scrum methodologies, with 300+ LeetCode problems solved.
+  }}
+\end{itemize}
+
+%-----------WORK EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Full-Stack Software Engineer}{June 2025 -- Present}
+{Bitwise Solutions}{Pune, Maharashtra, India}
+\resumeItemListStart
+\resumeItem{Develop enterprise full-stack applications for Global Payments Inc. on the BaseCRM project using a 6-technology stack -- Java, Spring Boot, Hibernate, JPA, React.js, and PostgreSQL -- supporting payment processing workflows for this global financial services client}
+\resumeItem{Engineer XML-based SOAP web services and REST APIs that integrate with 3-5 legacy payment systems and third-party financial service providers}
+\resumeItem{Design, build, and maintain RESTful API endpoints and backend microservices with relational database integration, achieving 70-80\% unit test coverage through JUnit testing and peer code reviews}
+\resumeItem{Collaborate with a cross-functional Agile and Scrum team of 15+ engineers across the full software development life cycle (SDLC), contributing to sprint planning, code reviews, and technical documentation using Swagger and OpenAPI}
+\resumeItem{Contribute to microservices architecture decisions across this team of 15+ engineers and participate in system design discussions to improve long-term maintainability and scalability of the BaseCRM platform}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Development Intern}{May 2024 -- July 2024}
+{LiSYS Technocraft LLP}{Pune, Maharashtra, India}
+\resumeItemListStart
+\resumeItem{Established a Spring Boot microservices architecture, reducing API response time by 35\% across client-facing applications}
+\resumeItem{Launched responsive React.js frontends integrated with REST APIs, increasing user engagement by 28\%}
+\resumeItem{Automated CI/CD monitoring pipelines using Jenkins and Docker, reducing system downtime by 40\%}
+\resumeItem{Delivered full-stack solutions for 5+ B2B and B2C clients, achieving a 95\% client satisfaction rate using Java, Spring Boot, and React.js}
+\resumeItemListEnd
+
+\resumeSubheading
+{Backend Developer Intern}{March 2023 -- August 2023}
+{Coincrowd}{Dubai, UAE (Remote)}
+\resumeItemListStart
+\resumeItem{Constructed Django REST framework microservices using test-driven development (TDD) and PostgreSQL, improving data processing efficiency by 30\%}
+\resumeItem{Developed 15+ RESTful API endpoints for business intelligence and analytics platforms with optimized SQL queries and indexing strategies}
+\resumeItem{Created a crypto analytics platform using predictive machine learning models (Random Forest, LSTM), increasing platform traffic by 40\%}
+\resumeItem{Engineered interactive data visualization dashboards using Python and React.js, improving user retention by 25\%}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Bachelor of Technology in Computer Science and Engineering}{August 2021 -- June 2025}
+{D Y Patil International University}{Pune, India -- CGPA: 8.88 / 10.0}
+\resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{AI-Powered Real Estate CRM System} $|$ \emph{Java, Spring Boot, React.js, TypeScript, PostgreSQL, OpenAI API, JWT, RBAC} $|$ \href{https://crm-adv-frontend-nitin1053.onrender.com/dashboard}{Live Demo}}{January 2025}
+\resumeItemListStart
+\resumeItem{Architected a full-stack CRM platform with 3 AI-driven capabilities -- property valuation, lead scoring, and market analysis -- using the OpenAI API integrated with a Spring Boot backend}
+\resumeItem{Implemented JWT authentication, Spring Security, and role-based access control (RBAC) for 3 user roles (Admin, Manager, Customer) with secure session management}
+\resumeItem{Built 20+ RESTful API endpoints for property, customer, and appointment management with PostgreSQL and Hibernate ORM, including Swagger/OpenAPI documentation}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{AI/ML Supply Chain Accelerator} $|$ \emph{Spring Boot, FastAPI, Next.js, React.js, Flask, Docker, Machine Learning} $|$ \href{https://portfolio-js-one-zeta.vercel.app/}{portfolio-js-one-zeta.vercel.app}}{2024 -- 2025}
+\resumeItemListStart
+\resumeItem{Built an AI/ML supply chain optimization platform for demand forecasting and inventory management, targeting SME and FMCG sectors}
+\resumeItem{Applied 5 ensemble machine learning models -- Random Forest, Gradient Boosting, ARIMA, SARIMA, and LSTM -- for time-series forecasting}
+\resumeItem{Orchestrated a 4-service microservices architecture spanning a Next.js frontend, Spring Boot middleware, FastAPI ML model serving, and Flask analytics API, all containerized with Docker}
+\resumeItem{Co-authored a peer-reviewed research paper on ML-driven supply chain optimization, published in IJRASET (2025)}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{AI Code Reviewer} $|$ \emph{Java, Spring Boot, React.js, Llama, Large Language Models (LLM)} $|$ \href{https://reviewly-9zt0.onrender.com/}{Live Demo}}{October 2025}
+\resumeItemListStart
+\resumeItem{Developed an LLM-powered automated code review tool using Llama for 3 core capabilities: code quality suggestions, bug detection, and explanations}
+\resumeItem{Configured a Spring Boot backend handling 3 core functions: LLM inference, session management, and structured review result storage with PostgreSQL}
+\resumeItem{Crafted a React.js frontend supporting 3 key features: file uploads, session history management, and structured review output rendering}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{E-Commerce Platform} $|$ \emph{Next.js, TypeScript, Sanity CMS, React.js} $|$ \href{https://kon-kon-e-commerce.vercel.app/}{kon-kon-e-commerce.vercel.app}}{November 2023}
+\resumeItemListStart
+\resumeItem{Shipped a performant full-stack e-commerce solution with Next.js SSR and SSG, achieving a 95\% Google Lighthouse performance score}
+\resumeItem{Reduced production issues by 40\% through TypeScript strict typing and interface-driven component development}
+\resumeItem{Integrated Sanity headless CMS for real-time product catalog management with custom GROQ query optimization}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Programming Languages:} Java, Python, JavaScript, TypeScript, SQL, HTML, CSS, XML \\
+    \textbf{Frameworks and Libraries:} Spring Framework, Spring Boot, Spring Security, Spring MVC, Hibernate, JPA, Django, Django REST Framework, React.js, Next.js, Node.js, Express.js, FastAPI, Flask \\
+    \textbf{Web Services and APIs:} RESTful APIs, SOAP Web Services, XML Web Services, OpenAPI, Swagger, JSON, JWT, OAuth 2.0 \\
+    \textbf{Databases:} PostgreSQL, MySQL, MongoDB, Firebase \\
+    \textbf{DevOps and Tools:} Git, GitHub, Docker, Jenkins, CI/CD Pipelines, Linux, Maven, Gradle, JUnit, Mockito, Postman, IntelliJ IDEA \\
+    \textbf{Architecture and Methodologies:} Microservices Architecture, REST API Design, RBAC, Agile, Scrum, TDD, OOP, Object-Oriented Design, Design Patterns, SDLC \\
+    \textbf{AI/ML and Cloud:} Machine Learning, OpenAI API, Large Language Models (LLM), Random Forest, LSTM, ARIMA, scikit-learn
+  }}
+\end{itemize}
+\vspace{-10pt}
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in]
+  \item Advanced Spring Boot -- Udemy (2025)
+  \vspace{-10pt}
+  \item Generative AI and Large Language Models -- Udemy (2025)
+  \vspace{-10pt}
+  \item Introduction to Internet of Things and Cloud Computing -- NPTEL (2024)
+  \vspace{-10pt}
+  \item Object-Oriented Programming in Java -- Udemy (2023)
+  \vspace{-10pt}
+  \item Introduction to Programming Using Java -- Coursera (2022)
+
+\end{itemize}
+\vspace{-10pt}
+
+%-----------ACHIEVEMENTS-----------
+\section{Awards and Achievements}
+\begin{itemize}[leftmargin=0.15in]
+  \item Secured a top-15 position in the NMIMS Mumbai Hackathon (2022) among 200+ competing teams
+  \vspace{-10pt}
+  \item Solved 300+ data structures and algorithms problems on LeetCode and CodeChef (2021 -- Present)
+  \vspace{-10pt}
+  \item Contributed 50+ open-source improvements across GitHub repositories with a strong acceptance rate (2022 -- Present)
+  \vspace{-10pt}
+  \item Co-authored a peer-reviewed research paper: AI/ML-Driven Supply Chain Optimization for SMEs -- IJRASET (2025)
+  \vspace{-10pt}
+  \item Led technical teams for IoT systems and smart home automation projects (2022 -- 2024)
+\end{itemize}
+\vspace{-10pt}
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+\begin{itemize}[leftmargin=0.15in]
+  \item \textbf{AI/ML-Driven Supply Chain Optimization for SMEs} -- International Journal for Research in Applied Science and Engineering Technology (IJRASET), 2025
+\end{itemize}
+\vspace{-10pt}
+
+\end{document}

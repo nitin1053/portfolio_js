@@ -88,7 +88,13 @@ export const projects: ProjectEntry[] = [
       "Integrated OpenAI API for valuations, trends, and intelligent lead scoring",
       "Built REST API with 20+ endpoints and responsive React TypeScript UI with analytics",
     ],
-    links: [{ label: "GitHub", href: "https://github.com/nitin1053/crm_adv" }],
+    links: [
+      {
+        label: "Live demo",
+        href: "https://crm-adv-frontend-nitin1053.onrender.com/dashboard",
+      },
+      { label: "GitHub", href: "https://github.com/nitin1053/crm_adv" },
+    ],
   },
   {
     name: "E-commerce platform",
@@ -116,6 +122,7 @@ export const projects: ProjectEntry[] = [
       "React frontend for uploads, sessions, and review results",
     ],
     links: [
+      { label: "Live demo", href: "https://reviewly-9zt0.onrender.com/" },
       { label: "GitHub", href: "https://github.com/nitin1053/Code-reviewer" },
     ],
   },
