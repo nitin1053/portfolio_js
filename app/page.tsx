@@ -13,6 +13,7 @@ import {
   skillGroups,
   achievements,
   certifications,
+  publications,
 } from "@/lib/content";
 
 export default function HomePage() {
@@ -122,6 +123,28 @@ export default function HomePage() {
                   ))}
                 </ul>
               </div>
+            </div>
+            <div className="card-ring mt-10 rounded-2xl bg-[var(--surface-card)] p-6 sm:p-8">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-[var(--accent-strong)]">
+                Publications
+              </h3>
+              <ul className="mt-5 space-y-3 text-sm leading-relaxed text-[var(--text-muted)]">
+                {publications.map((publication) => (
+                  <li key={publication.title} className="relative pl-5">
+                    <span className="absolute left-0 top-[0.55em] size-1 rounded-full bg-[var(--accent-strong)] opacity-80" />
+                    <a
+                      href={publication.href}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="font-medium text-[var(--accent-strong)] underline-offset-2 hover:underline"
+                    >
+                      {publication.title}
+                    </a>
+                    {" — "}
+                    {publication.venue}, {publication.year}
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </section>
